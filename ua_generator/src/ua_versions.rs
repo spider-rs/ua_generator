@@ -4,6 +4,6 @@
 /// Newest Chrome major in the fetched data.
 pub const NEWEST_CHROME_MAJOR: u32 = 159;
 /// Newest Firefox major in the fetched data.
-pub const NEWEST_FIREFOX_MAJOR: u32 = 161;
+pub const NEWEST_FIREFOX_MAJOR: u32 = 162;
 /// Newest Safari major in the fetched data.
 pub const NEWEST_SAFARI_MAJOR: u32 = 27;
